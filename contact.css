@@ -1,0 +1,281 @@
+body{
+    direction: rtl;
+    width: 99vw;
+    margin: 0;
+    font-family: 'Rubik', sans-serif;
+}
+
+#nav{
+
+   display: flex;
+   background-color: white;
+   width: 100%;
+   height: 10vh;
+}
+#logo{
+    width: 5vw;
+    height: 10vh;
+    display: block;
+}
+
+.menu{
+    display: flex;
+    flex-direction:row;
+ margin-top: 5%;
+    font-size: 20px;
+    text-decoration: none;
+
+
+}
+.menu1{
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: space-around;
+    gap: 65px;
+    margin-right:60px;
+    font-weight: bold;
+    
+}
+#contactpaper{
+    position: relative;
+}
+.contact1{
+    display: flex;
+margin-top:1%;
+font-size: 20px;
+position: absolute; left: 3%;
+
+
+}
+#contact1{
+    display: flex;
+    background-color: #ffb700;
+    border-radius: 24.5px;
+    background-size: cover;
+    padding: 9px 50px;
+    font-weight: bold;
+  
+
+
+}
+a{
+    text-decoration: none;
+
+}
+.homepaper{
+    margin-top: 1%;
+    font-size: 20px;
+   
+
+
+}
+#homepaperh{
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 10px;
+    
+
+}
+h4{
+    margin-top: 1%;
+font-size: 20px;
+
+
+
+}
+#top{
+    background: linear-gradient(to bottom, rgba(63, 210, 242, 0.3), rgba(63, 210, 242, 0.8));
+padding-bottom: 10%;
+
+}
+#porerch{
+    margin-top: 0%;
+    margin-right: 12%;
+}
+#porerch2{
+    margin-right: 9%;
+    width:7%;
+}
+#details{
+    display: flex;
+    flex-direction: column;
+    margin-right: 40%;
+}
+.data{
+    width:25% ;
+    height: 4vh;
+    border-radius: 25px;
+}
+#data{
+    width: 25%;
+    height: 10vh;
+}
+.accept{
+    width: 1px;
+    flex-direction: column;
+}
+#send{
+    justify-content: center;
+text-align: center;
+    width: 20%;
+    height: 4vh;
+    border-radius: 25px;
+    background-color: #ffb700;
+    color: black;
+    border: solid black;
+    padding-top: 2%;
+}
+#porerch3{
+   
+    position: absolute;
+    left: 5%;
+    bottom: -15%;
+
+}
+#footer{
+width: 100%;
+background-color: white;
+margin-top: 3%;
+
+}
+#logo3{
+
+}
+.ikon{
+    width: 1.5%;
+    height: 3vh;
+    margin: 0.5%;
+
+}
+#citoov{
+    font-size: 20px;
+}
+#send{
+    font-size: 25px;
+    height: 6vh;
+    width: 30%;
+}
+#rr{
+   display: flex;
+}
+#send:hover{
+    background-color: black;
+    border: solid #ffb700;
+    color: #ffb700;
+
+}
+@media screen and (min-width:768px) and (max-width:1024px)  {
+    #porerch3{
+        width: 30%;
+        height: 20vh;
+     }
+    a{
+       
+        color: #291f58;
+        font-size: 15px;
+        
+       
+    }
+    .menu1{
+        margin-bottom: 1px;
+       gap: 15px;
+       margin: 0%;
+      }
+      #logo{
+        margin-right: 2%;
+        width: 10vw;
+        height: 10vh;
+        margin-bottom: 2%;
+    }
+    #homepaperh{
+        margin-right: 4%;
+        }
+        html{
+            width: 100%;
+        }
+        .data{
+            width:60% ;
+            height:5vh;
+        }
+        #data{
+            width: 60%;
+        }
+        #send{
+            font-size: 20px;
+            height: 5vh;
+            width: 50%;
+        }
+      
+         #top{
+            height: 150vh;
+            width: 100%;
+         }
+         .ikon{
+            width: 3%;
+        
+        }
+}
+@media screen and (min-width:320px) and (max-width:428px) {
+    
+    a{
+        font-size: 14px;
+        color: #291f58;
+        
+       
+    }
+    p{
+        
+        font-size: 25px;
+        margin-top: 20px;
+    }
+    .menu1{
+        margin-bottom: 1%;
+       gap: 7px;
+       margin: 0%;
+    }
+    #logo{
+        margin-right: 0%;
+        width: 12vw;
+        height: 10vh;
+        margin-bottom: 2%;
+    }
+    .picturewho{
+        width: 30px;
+        height: 10vw;
+     }
+     
+     #contact1{
+        display: none;
+     }
+     #porerch3{
+        width: 30%;
+        height: 12vh;
+     }
+     
+         #details{
+    
+        margin-right: 10%;
+         }
+    .logo3{
+        width: 28%;
+        height: 12vh;
+    }
+    .ikon{
+        width:5%;
+    }
+    .data{
+        width:70% ;
+        height:5vh;
+    }
+    #data{
+        width: 70%;
+    }
+    #send{
+    
+        width: 80%;
+        height:6vh;
+        }
+    
+     }
+   
+    

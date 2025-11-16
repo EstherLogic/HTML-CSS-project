@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infinite Rotating Images</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f0f0f0;
+        }
+
+        .image-container {
+            width: 100%; /* כל הרוחב של המסך */
+            overflow: hidden; /* הסתרת החלקים שמחוץ למסגרת */
+            position: relative;
+        }
+
+        .image-slider {
+            display: flex;
+            width: 200%; /* נעשה שימוש ב-200% כדי להחיל את התמונות פעמיים */
+            animation: slide 15s linear infinite; /* אנימציה נמשכת בצורה סיבובית */
+        }
+
+        .image-slider img {
+            width: 20%; /* כל תמונה תתפוס 20% מהרחב של הקונטיינר */
+            height: auto; /* שמירה על פרופורציות */
+            margin-right: 10px; /* רווח קטן בין התמונות */
+        }
+
+        /* אנימציה סיבובית - התמונות יזוזו מימין לשמאל */
+        @keyframes slide {
+            0% {
+                transform: translateX(0); /* התחל מהמצב ההתחלתי */
+            }
+            100% {
+                transform: translateX(-50%); /* בסיום האנימציה, כל התמונות יצאו מהצד השני */
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="image-container">
+        <div class="image-slider">
+            <!-- שורת תמונות -->
+            <img src="https://via.placeholder.com/200x150?text=Image+1" alt="Image 1">
+            <img src="https://via.placeholder.com/200x150?text=Image+2" alt="Image 2">
+            <img src="https://via.placeholder.com/200x150?text=Image+3" alt="Image 3">
+            <img src="https://via.placeholder.com/200x150?text=Image+4" alt="Image 4">
+            <img src="https://via.placeholder.com/200x150?text=Image+5" alt="Image 5">
+            <!-- שכפול התמונות לצורך סיבוב -->
+            <img src="https://via.placeholder.com/200x150?text=Image+1" alt="Image 1">
+            <img src="https://via.placeholder.com/200x150?text=Image+2" alt="Image 2">
+            <img src="https://via.placeholder.com/200x150?text=Image+3" alt="Image 3">
+            <img src="https://via.placeholder.com/200x150?text=Image+4" alt="Image 4">
+            <img src="https://via.placeholder.com/200x150?text=Image+5" alt="Image 5">
+        </div>
+    </div>
+</body>
+</html>

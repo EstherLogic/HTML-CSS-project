@@ -1,0 +1,598 @@
+body {
+    direction: rtl;
+    width: 99vw;
+    font-family: 'Rubik', sans-serif;
+
+}
+
+#home {}
+
+#nav {
+
+    display: flex;
+    background-color: white;
+    width: 100%;
+    height: 10vh;
+}
+
+#logo {
+    width: 5vw;
+    height: 10vh;
+display: block;
+}
+
+#title {
+    font-size: 60px;
+    margin-top: 1%;
+    margin-bottom: 5%;
+    color: white;
+}
+
+.menu {
+    display: flex;
+    flex-direction: row;
+    margin-top: 5%;
+    font-size: 20px;
+    text-decoration: none;
+
+
+}
+
+.menu1 {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: space-around;
+    gap: 65px;
+    margin-right: 60px;
+    font-weight: bold;
+}
+
+.contact {
+    display: flex;
+    margin-top: 1%;
+    font-size: 20px;
+    position: absolute;
+    left: 3%;
+
+
+}
+
+#contact {
+    display: flex;
+    background-color: #ffb700;
+    border-radius: 24.5px;
+    background-size: cover;
+    padding: 9px 50px;
+    font-weight: bold;
+display: block;
+
+}
+
+a {
+    text-decoration: none;
+    
+
+}
+
+#main {
+    background-image: url(terminal-homepage-min.png);
+    background-size: cover;
+    width: 100%;
+    height: 67vh;
+    border-radius: 0 0 40% 5%;
+    
+
+}
+
+#yellow {
+    background: linear-gradient(to bottom, rgba(255, 188, 63, 0.4), #ffbc3f);
+    padding-bottom: 400px;
+    border-radius: 0 0 10% 40%;
+width: 100%;
+}
+
+.contact1 {
+    display: flex;
+    margin-top: 1%;
+    font-size: 20px;
+    justify-content: center;
+
+
+}
+
+#contact1 {
+    display: flex;
+    background-color: #ffb700;
+    border-radius: 24.5px;
+    background-size: cover;
+    padding: 12px 70px;
+    font-weight: bold;
+
+
+}
+
+.log2 {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 0%;
+
+}
+
+#log2 {
+    margin-top: 5%;
+    width: 8%;
+}
+
+h1 {
+    font-size: 65px;
+    text-align: center;
+    font-weight: bold;
+    color: rgb(255, 255, 255);
+    margin-top: 0%;
+}
+
+#plane {
+    margin-right: 7%;
+    margin-top: 1.5%;
+    display: block;
+}
+
+label {
+    display: inline-block;
+    font-size: 16px;
+    color: rgb(8, 8, 54);
+    border: none;
+    cursor: pointer;
+    margin: 15px;
+    text-align: center;
+    border-radius: 10px 10px 0 0;
+
+}
+
+
+.text {
+    display: none;
+    margin-top: 0px;
+    font-size: 18px;
+    color: rgb(8, 8, 54);
+    padding: 50px;
+    border-radius: 0 0 10px 10px;
+
+}
+
+.icon {
+    width: 30px;
+}
+
+input[type="checkbox"]:checked+label+.text {
+    display: block;
+}
+
+
+input[type="checkbox"] {
+    display: none;
+}
+
+#caftorim {
+    display: inline-block;
+    flex-direction: row;
+    width: 50%;
+    margin-right: 7%;
+    gap: -5px;
+    margin-top: 13%;
+}
+
+.graf {
+    background-color: white;
+    padding: 1%;
+    margin: 1%;
+    border-radius: 10px;
+}
+
+#picture1 {
+    margin-right: 5%;
+}
+
+
+
+h1 {
+    color: rgb(8, 8, 54);
+    font-size: 40px;
+
+
+}
+
+#hodaa {
+    background-color: white;
+    width: 100%;
+    margin-bottom: 3%;
+}
+
+#edcon {
+    background-color: rgb(8, 8, 54);
+    color: white;
+    padding: 40px;
+    text-align: center;
+    width: 20%;
+    border-radius: 30px;
+    margin-right: 37%;
+    margin-top: 0%;
+}
+#nicepic{
+    display: none;
+}
+#nicepic1{
+    display: none;
+}
+
+.cvaya {
+    background: linear-gradient(to bottom, rgba(63, 210, 242, 0.3), rgba(63, 210, 242, 0.8));
+    padding-top: 200px;
+    border-radius: 10% 40% 15% 10%;
+    padding-bottom: 300px;
+
+}
+
+h2 {
+    text-align: center;
+    font-size: 55px;
+
+}
+
+#p {
+    font-size: 30px;
+    text-align: center;
+
+}
+
+#picvaya {
+    width: 100%;
+}
+
+.picvaya {
+    width: 16%;
+}
+
+
+#title1 {
+    margin-top: 1%;
+}
+
+#backvid {
+    margin-top: 5%;
+    background: linear-gradient(to bottom, rgba(238, 85, 205, 0.3), rgba(252, 147, 234, 0.8));
+    border-radius: 40% 30% 10% 30%;
+}
+
+#vid {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding: 10% 5% 20% 0;
+}
+#baby1{
+    display: block;
+    width:15%;
+    margin-right:85%;
+    margin-top: 0%;
+}
+#baby{
+    display: block;
+    
+}
+h5{
+    font-size:40px ;
+    margin-right: 50%;
+}
+#arrow{
+    width: 10%;
+    margin-right: 70%;
+    margin-top: 0%;
+}
+body {
+    margin: 0;
+    padding: 0;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-container {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+}
+
+.image-slider {
+    display: flex;
+    animation: slide 15s linear infinite;
+}
+
+.image-slider img {
+    width: 16.6%;
+    height: auto;
+    margin-left: 10px;
+}
+
+
+@keyframes slide {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(100%);
+    }
+}
+
+#footer {
+    width: 100%;
+    background-color: white;
+    margin-top: 3%;
+
+}
+
+.ikon {
+    width: 1.5%;
+    height: 3vh;
+    margin: 0.5%;
+
+}
+
+#citoov {
+    font-size: 20px;
+}
+
+   
+
+
+@media screen and (min-width: 328px) and (max-width: 600px){
+    #main {
+        background-image: url(picture@2x.png);
+        background-size: cover;
+        width: 100%;
+        height: 60vh;
+        border-radius: 0%;
+    }
+    #nicepic1{
+        display: none;
+    }
+    #nicepic{
+        display: block;
+    }
+    #caftorim {
+        width: 90%;
+        margin-right: 7%;
+        gap: -5px;
+        margin-top: 13%;
+    }
+    #plane {
+        display:none;
+    }
+    #nav {
+
+        display: flex;
+        background-color: white;
+        width: 100%;
+        height: 10vh;
+    }
+    .menu {
+        margin-top: 2%;
+        font-size: 15px; 
+
+    }
+    
+    .menu1 {
+        gap: 35px;
+       margin: 0%;
+        gap: 1%;
+    }
+    #logo {
+    display: none;
+    }
+    #contact {
+    display: none;
+    
+    }
+    .contact1{
+        margin-top: 35%;
+    }
+    #title {
+        font-size: 30px;
+        margin-right: 0%;
+        margin-bottom: 10%;
+    }
+    
+    #log2 {
+        margin-top: 8%;
+        width: 30%;
+    }
+    #yellow {
+        border-radius: 0% 0% 50px 50px;
+padding-bottom: 250px;    }
+
+    #picture1 {
+        margin-top: 15%;
+        width:40%;
+            margin-right: 30%;
+    }
+    .cvaya {
+        border-radius:  50px ;
+    
+    }
+    #edcon {
+        padding: 40px;
+        text-align: center;
+        width: 50%;
+        border-radius: 30px;
+        margin-right: 15%;
+        margin-top: 0%;
+    }
+    .image-slider img {
+        width: 50%;
+        
+    }
+    .image-slider {
+        animation: slide 4s linear infinite;
+    }
+    #backvid {
+        border-radius: 0%;
+    }
+    video {
+       width: 100%; 
+       margin-right: 0%;
+    }
+    #baby{
+        display: none;
+    }
+    #baby1{
+       display: none;
+    }
+    h5{
+        font-size:30px ;
+        margin-right: 50%;
+        margin-top: 3%;
+    }
+    #arrow{
+        width: 20%;
+        margin-top: 10%;
+    }
+    #backvid {
+        border-radius: 80px 80px 400px 0;
+    }
+    #vid {
+        padding: 30% 0% 0% 0%;  }
+        .ikon {
+            width:5%;
+            height: 3vh;
+            margin: 0.5%;
+        
+        }
+        
+    
+}
+@media (min-width: 600px) and (max-width: 1024px) {
+
+    #main {
+        background-size: cover;
+        width: 100%;
+        border-radius: 0%;
+    }
+    #contact {
+        display: none;
+        }
+        #logo {
+            width: 10vw;
+        }
+        
+        #title {
+            font-size: 50px;
+        }
+        
+        
+        #nav{
+            padding-bottom: 2%;
+        }
+        #caftorim {
+            width: 90%;
+            margin-right: 5%;
+            gap: -5px;
+            margin-top: 13%;
+        }
+        #log2 {
+            width: 20%;
+        }
+        #yellow {
+            border-radius: 0% 0% 350px 80px;
+            width: 100%;
+    padding-bottom: 250px;  
+  }
+        #picture1 {
+            margin-top: 15%;
+            width:30%;
+                margin-right: 30%;
+        }
+        #edcon {
+            padding: 30px;
+            width: 30%;
+            margin-right: 32%;
+            margin-top: 0%;
+        }
+        .image-slider img {
+            width: 35%;
+            
+        }
+        .image-slider {
+            animation: slide 10s linear infinite;
+        }
+        #backvid {
+            margin-top: 5%;
+            border-radius: 140px 140px 30px 30px;
+        }
+        .cvaya {
+            background: linear-gradient(to bottom, rgba(63, 210, 242, 0.3), rgba(63, 210, 242, 0.8));
+            padding-top: 200px;
+            border-radius: 350px 80px 140px 140px;
+            padding-bottom: 300px;
+        
+        }
+        .ikon {
+            width:2%;
+            height: 3vh;
+        
+        }
+        #nicepic{
+            display: none;
+        }
+        #nicepic1{
+            display:block;
+padding-right: 69%;       
+ 
+}
+video {
+    width: 100%; 
+    margin-right: 0%;
+ }
+ #baby{
+     display: none;
+ }
+ #baby1{
+    display: none;
+ }
+ h5{
+     font-size:30px ;
+     margin-right: 50%;
+     margin-top: 3%;
+ }
+ #arrow{
+     width: 20%;
+     margin-top: 10%;
+ }
+ 
+ #vid {
+     padding: 30% 0% 0% 0%;  }
+     .ikon {
+         width:3%;
+         height: 3vh;
+         margin: 0.5%;
+     
+     }
+     #nav {
+
+     
+        height: 10vh;
+    }
+    .menu {
+        margin-top: 2%;
+        font-size: 20px; 
+
+    }
+    
+    .menu1 {
+        gap: 35px;
+       margin: 0%;
+        gap: 1%;
+    }
+             
+        
+        
+    }

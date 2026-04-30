@@ -9,7 +9,7 @@ This project was built using **HTML and CSS** and focuses on a colorful design a
 
 ## 🎥 Demo
 
-![Bamba Demo](demo.gif)
+<img width="1893" height="1006" alt="demo" src="https://github.com/user-attachments/assets/77915515-94f3-4a5a-ad73-db56173ed801" />
 
 ---
 
